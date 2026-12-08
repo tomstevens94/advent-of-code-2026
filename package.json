@@ -1,0 +1,19 @@
+{
+  "scripts": {
+    "start": "tsx run.ts"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "name": "advent-of-code-2026",
+  "version": "1.0.0",
+  "main": "index.js",
+  "repository": "https://github.com/tomstevens94/advent-of-code-2026",
+  "author": "tomstevens94 <tommstevens94@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@types/node": "^25.0.3"
+  }
+}
